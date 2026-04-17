@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "gemini-new-tab-shortcut",
+  "version": "1.0",
+  "description": "dキーを押すとGeminiを新しいタブで開きます",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
